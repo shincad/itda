@@ -1,0 +1,7 @@
+{
+  "ServerHost": "121.143.3.101",
+  "ServerPort": 5871,
+  "UseTls": true,
+  "AuthToken": "p2p_rdp_secure_2026",
+  "StartMinimized": false
+}
